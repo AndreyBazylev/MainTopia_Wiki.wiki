@@ -7,11 +7,11 @@
 
 Политическая карта:
 
-<img width="1700" height="1400" alt="Полит" src="https://github.com/user-attachments/assets/0cd1b4d4-d209-4f6f-82cb-4bef7da53242" />
+<img width="1700" height="700" alt="Полит" src="https://github.com/user-attachments/assets/0cd1b4d4-d209-4f6f-82cb-4bef7da53242" />
 
 Биотическая карта:
 
-<img width="1700" height="1400" alt="Гео" src="https://github.com/user-attachments/assets/b7f7963f-4f42-4082-93d7-0609aad89b61" />
+<img width="1700" height="700" alt="Гео" src="https://github.com/user-attachments/assets/b7f7963f-4f42-4082-93d7-0609aad89b61" />
 
 ***
 
